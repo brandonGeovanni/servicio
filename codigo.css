@@ -1,0 +1,217 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background:
+        radial-gradient(ellipse at 50% 100%, #073d9e 0%, transparent 45%),
+        radial-gradient(ellipse at 50% 0%, #071c49 0%, transparent 55%),
+        #020817;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    padding: 35px;
+    background: linear-gradient(
+        145deg,
+        rgba(24, 52, 100, 0.75),
+        rgba(5, 15, 37, 0.95)
+    );
+    border: 1px solid #167bff;
+    border-radius: 27px;
+    box-shadow: 0 0 35px rgba(0, 100, 255, 0.2);
+    backdrop-filter: blur(20px);
+}
+
+h1 {
+    font-size: clamp(28px, 5vw, 45px);
+    font-weight: 800;
+    margin-bottom: 25px;
+    background: linear-gradient(90deg, #168aff, #00c6ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+h2 {
+    color: #38a5ff;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.menu button {
+    padding: 15px 25px;
+    border-radius: 50px;
+    background: linear-gradient(100deg, #079eff, #0049ed);
+    box-shadow: 0 8px 25px #006eff44;
+}
+
+.menu button:hover,
+.btn-generar:hover,
+#btnLogin:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px #008cff88;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+input {
+    width: 100%;
+    height: 58px;
+    background: rgba(2, 10, 27, 0.8);
+    border: 1px solid #40577e;
+    border-radius: 15px;
+    padding: 0 20px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 18px;
+}
+
+input::placeholder {
+    color: #8797b3;
+}
+
+input:focus {
+    border-color: #168aff;
+    box-shadow: 0 0 20px #087bff33;
+}
+
+.btn-generar,
+#btnLogin {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    height: 58px;
+    border-radius: 50px;
+    margin: 15px auto 25px;
+    background: linear-gradient(100deg, #079eff, #0049ed);
+    box-shadow: 0 8px 25px #006eff44;
+}
+
+#codigoQR {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 230px;
+    margin: 20px auto;
+}
+
+#codigoQR canvas,
+#codigoQR img {
+    background: white;
+    padding: 12px;
+    border-radius: 14px;
+    max-width: 100%;
+    height: auto;
+}
+
+#estado {
+    margin: 15px 0;
+    color: #24e88b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#descargar,
+#btnCerrarSesion {
+    padding: 15px 30px;
+    border-radius: 50px;
+    background: linear-gradient(100deg, #7545ff, #3929e9);
+    margin: 15px;
+}
+
+#descargar:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#login {
+    max-width: 450px;
+    margin: auto;
+}
+
+#mensajeLogin {
+    margin: 15px;
+    font-weight: 600;
+}
+
+#listaInformacion {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#listaInformacion div {
+    background: rgba(1, 9, 25, 0.8);
+    border: 1px solid #087bff;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+#listaInformacion p {
+    color: white;
+    margin-bottom: 10px;
+}
+
+#listaInformacion small {
+    color: #38a5ff;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .contenedor {
+        padding: 25px 18px;
+    }
+
+    .menu {
+        flex-direction: column;
+    }
+
+    .menu button {
+        width: 100%;
+    }
+}
